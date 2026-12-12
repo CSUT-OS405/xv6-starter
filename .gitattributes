@@ -1,0 +1,3 @@
+# Unix line endings on every OS. With Windows line endings, the Makefile and
+# scripts break inside Docker.
+* text=auto eol=lf
